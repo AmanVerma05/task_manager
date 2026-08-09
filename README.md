@@ -31,12 +31,13 @@ change .env.example to .env
 npm install
 npm run dev
 
-## Demo login credentials-
+## 🔐 Demo Credentials
 
-1. "email": "user1@example.com",
-   "password": "password123"
+| User | Email | Password |
+|---|---|---|
+| User 1 | user1@example.com | password123 |
+| User 2 | user2@example.com | password123 |
 
-2. "email": "user2@example.com",
-   "password": "password123"
+> These accounts contain seeded demo data and are intended only for local testing.
 
 
